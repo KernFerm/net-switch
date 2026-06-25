@@ -2,7 +2,7 @@
 # Python 3.11.9+ required
 
 # Core GUI Framework
-customtkinter>=5.2.2
+customtkinter>=6.0.0
 
 # Additional dependencies that may be needed
 # tkinter is included with Python standard library
